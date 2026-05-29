@@ -1,0 +1,18 @@
+{
+  "cruds": [
+    {
+      "color": "red",
+      "id": 1
+    },
+    {
+      "id": 3,
+      "name": "Mirox",
+      "color": "green"
+    },
+    {
+      "name": "favuwuzl",
+      "color": "red",
+      "id": 4
+    }
+  ]
+}
